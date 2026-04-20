@@ -1,16 +1,14 @@
-## Hi there 👋
+## 👋 Привет! Я Артём
+Python-разработчик, который любит превращать идеи в работающий код. Сейчас фокусируюсь на **коммерческой разработке**: проектирую бэкенды, деплою сервисы и автоматизирую процессы.
 
-<!--
-**printnewcode/printnewcode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠 Мой стек
+`Python` • `Django` • `Django REST` • `SQL` • `Docker` • `PyTelegramBotApi` • `Git` • `Linux`
 
-Here are some ideas to get you started:
+### 🚀 Чем занимаюсь
+- Пишу поддерживаемый код для продакшена
+- Проектирую и контейнеризую приложения с Docker
+- Разрабатываю интерактивных Telegram-ботов и API
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🤝 Контакты
+Открыт к интересным проектам, код-ревью и совместным экспериментам.  
+📩 [Email](mailto:zenit200803@mail.ru) | 💬 [Telegram](https://t.me/artemchikk33) |
